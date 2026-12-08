@@ -1,13 +1,20 @@
-﻿CALIBRO RE TOOLKIT (Ghidra 12.2+) - QUICK START GUIDE
+﻿CALIBRO RE TOOLKIT (Ghidra 12.2+) — INSTALLATION & QUICK START GUIDE
+1. REQUIREMENTS
+• Ghidra 12.2 or newer (configured with JDK 21+).
+• Modern default web browser (Chrome, Edge, Firefox) for interactive graph modules (DeepSurfaceAuditor, ExportGraphLink, ExecutionHeatmap).
+• Optional for dynamic bridges: WinDbg / Windows SDK, Process Monitor, or VS Code (added to system PATH).
+2. INSTALLATION
+Step 1. Copy the provided .java files into your Ghidra user scripts directory:
+• Windows: C:\Users<Your_Username>\ghidra_scripts\
+• Linux / macOS: ~/ghidra_scripts/
+Step 2. Open your target binary (.sys, .exe, .dll) in CodeBrowser and let Auto Analyze finish.
+Step 3. Go to Window -> Script Manager (or click the green Play icon on the toolbar).
+Step 4. Click the Refresh button (circular arrow icon in the top-right corner) to reload the script index.
+Step 5. Select the Calibro folder in the left category tree to view all installed modules.
+3. ADDING TO TOP MENU (1-CLICK LAUNCH)
+• Check the box in the "In Tool" column next to each desired script inside Script Manager.
+• A new "Calibro" menu tab will appear in the top bar of CodeBrowser.
+4. LICENSE & SUPPORT
+This software is proprietary intellectual property of Calibro Technology (Kernel Whisperer). Redistribution or public sharing is strictly prohibited.
+Support & updates:https://vk.ru/club241357993
 
-1. INSTALLATION
-Copy all .java files to your Ghidra scripts folder: C:\Users\<Username>\ghidra_scripts\
-Open target binary in CodeBrowser and let Auto Analyze finish.
-Go to Window -> Script Manager, click Refresh, and select the Calibro category.
-
-2. TOP MENU ACCESS
-Check the In Tool box next to each script to add a Calibro menu tab to the top bar.
-
-3. LICENSE & SUPPORT
-Proprietary software by Calibro Technology (Kernel Whisperer). Redistribution is prohibited.
-Contact: https://vk.ru
