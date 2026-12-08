@@ -2,12 +2,12 @@
 
 1. СТ
 Скопируйте .java файлы в папку скриптов Ghidra: C:\Users\<мя>\ghidra_scripts\
-ткройте бинарник в CodeBrowser, дождитесь завершения Auto Analyze.
-ткройте Window -> Script Manager, нажмите Refresh и выберите папку Calibro.
+Откройте бинарник в CodeBrowser, дождитесь завершения Auto Analyze.
+Откройте Window -> Script Manager, нажмите Refresh и выберите папку Calibro.
 
 2. ЫСТЫ С
 оставьте галочку In Tool слева от нужного скрипта — в верхнем меню появится вкладка Calibro.
 
 3. 
-роприетарное  Calibro Technology (Kernel Whisperer). ередача третьим лицам запрещена.
+Проприетарное  Calibro Technology (Kernel Whisperer). ередача третьим лицам запрещена.
 Связь: https://vk.ru
