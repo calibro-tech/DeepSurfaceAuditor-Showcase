@@ -1,0 +1,13 @@
+﻿CALIBRO RE TOOLKIT (Ghidra 12.2+) - QUICK START GUIDE
+
+1. INSTALLATION
+Copy all .java files to your Ghidra scripts folder: C:\Users\<Username>\ghidra_scripts\
+Open target binary in CodeBrowser and let Auto Analyze finish.
+Go to Window -> Script Manager, click Refresh, and select the Calibro category.
+
+2. TOP MENU ACCESS
+Check the In Tool box next to each script to add a Calibro menu tab to the top bar.
+
+3. LICENSE & SUPPORT
+Proprietary software by Calibro Technology (Kernel Whisperer). Redistribution is prohibited.
+Contact: https://vk.ru
