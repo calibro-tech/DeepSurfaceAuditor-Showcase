@@ -43,4 +43,4 @@ https://github.com/user-attachments/assets/8cd094b4-d383-475b-a0a4-9301688e8926
 Source code is closed. Individual module licenses, full 12-module suite packages, and custom enterprise builds are available upon direct request:
 
 * **GitHub:** [@calibro-tech](https://github.com)
-* **Contact:** https://vk.ru/club241357993
+* **Contact:** https://vk.ru
