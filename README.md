@@ -1,9 +1,7 @@
-# DeepSurfaceAuditor-Showcase
- Commercial showcase &amp; documentation for DeepSurfaceAuditor — 3-in-1 static &amp; attack surface auditor for Windows kernel drivers (.sys) and binaries in Ghidra.
-# 🔍 DeepSurfaceAuditor — Commercial Edition
+# 🛡️ Calibro RE Toolkit — Commercial Suite (Ghidra 12.2+)
 
-**3-in-1 Static & Attack Surface Auditor with Interactive Browser Graph for Ghidra**  
-*Automated VTable resolution, IOCTL/IRP surface mapping, and race condition auditing for Windows kernel drivers (`.sys`) and native binaries (`.exe` / `.dll`).*
+**12 Specialized Static Analysis, Attack Surface Auditing & Dynamic Bridge Modules for Reverse Engineers**  
+*Proprietary toolset for Windows kernel driver (`.sys`) auditing, vulnerability hunting, and seamless integration between Ghidra, WinDbg, Process Monitor, and VS Code.*
 
 ---
 
@@ -16,20 +14,33 @@ https://github.com/user-attachments/assets/8cd094b4-d383-475b-a0a4-9301688e8926
 
 
 ---
+## 📦 Complete 12-Module Arsenal
 
-## 🚀 Key Capabilities
+### 1. Attack Surface & Vulnerability Auditing
+* **`DeepSurfaceAuditor`** — 3-in-1 Static & Attack Surface Auditor (`VTable` & indirect call resolver + `IOCTL`/`IRP` mapper + `Race Condition` & lock auditor) with a zero-lag interactive HTML5/SVG browser graph and built-in C inspector.
+* **`SourceToSinkAudit`** — Global *Sink-to-Source* data-flow tracer across internal functions to pinpoint dangerous API calls and tainted input paths.
+* **`AuditCurrentFunc`** — Fast, lightweight single-function security audit for dangerous calls, buffer operations, and missing checks without heavy memory overhead.
 
-* **Phase 1 — VTable & Indirect Call Resolver:** Automatically scans `.rdata` / `.data` sections, reconstructs broken `XREF`s, and restores hidden indirect call edges (`call qword ptr [reg + offset]`).
-* **Phase 2 — IOCTL & IRP Surface Mapper:** Decodes 32-bit `CTL_CODE` constants, identifies buffering methods (`BUFFERED`, `DIRECT`, `NEITHER`), and flags unvalidated `METHOD_NEITHER` handlers lacking `ProbeForRead` / `ProbeForWrite` as `CRITICAL`.
-* **Phase 3 — Race Condition & Lock Auditor:** Tracks global memory access (`.data` / `.bss`) across threads and detects missing synchronization primitives (`KeAcquireSpinLock`, `ExAcquireFastMutex`, `AcquireSRWLockExclusive`, etc.).
-* **Zero-Lag Interactive HTML5/SVG Graph:** Renders hundreds of nodes in your default browser with zero RAM overhead on Ghidra, featuring real-time risk filters, chain isolation, built-in C decompiler inspector, and 1-click export (`PNG` / `SVG` / `TXT`).
+### 2. Dynamic Debugging & Telemetry Bridges
+* **`SendToWinDbg`** — One-click address calculation and context transfer from Ghidra directly into WinDbg for live kernel/user-mode breakpoint setup.
+* **`MountWinDbgDump`** — Automated mounting, symbol alignment, and memory mapping of WinDbg crash dumps (`.dmp`) inside Ghidra.
+* **`JumpFromProcMon`** — Instant navigation from Process Monitor (`ProcMon`) stack traces and module offsets straight to the target instruction in Ghidra.
+* **`SendToVSCode`** — Direct export of decompiled C code and function metadata into Visual Studio Code for external analysis.
+
+### 3. Visualization, Diffing & Workflow Acceleration
+* **`ExportGraphLink`** — Standalone interactive graph exporter combining `CFG`, `Call Chain`, decompiled C pseudocode, and `Stack A/B Diff`.
+* **`ExecutionHeatmap`** — Visual execution path and branch coverage heatmap overlay on function graphs.
+* **`DivergencePin`** — Execution flow divergence tracker for patch-diffing and comparative branch analysis.
+* **`LiveSliceExport`** — Real-time extraction of active analysis slices, decompiled routines, and cross-reference context.
+* **`PasteAndGo`** — Instant clipboard-driven navigation to raw addresses, RVAs, or offsets.
+
 
 ---
 
 ## 💼 Licensing & Inquiries
 
-**DeepSurfaceAuditor** is a proprietary commercial tool developed by **Calibro Technology (Kernel Whisperer)**.  
-Source code is closed. Binary/script licensing, custom enterprise builds, and audit inquiries are available upon direct request:
+**Calibro RE Toolkit** is proprietary commercial software developed by **Calibro Technology (Kernel Whisperer)**.  
+Source code is closed. Individual module licenses, full 12-module suite packages, and custom enterprise builds are available upon direct request:
 
 * **GitHub:** [@calibro-tech](https://github.com)
 * **Contact:** https://vk.ru/club241357993
